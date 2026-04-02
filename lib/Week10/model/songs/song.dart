@@ -4,6 +4,7 @@ class Song {
   final String artistId;
   final Duration duration;
   final Uri imageUrl;
+  int likes;
 
   Song({
     required this.id,
@@ -11,6 +12,7 @@ class Song {
     required this.artistId,
     required this.duration,
     required this.imageUrl,
+    this.likes = 0,
   });
 
   @override
